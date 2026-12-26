@@ -3,6 +3,6 @@
 Entry for the make.fun bounty: the official handover text, written to
 `/output/entry.txt` by `main.py`.
 
-![make.fun](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772.svg)
-![rank](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/hioraeriska/note-4778e772/rank.svg)
-![reward](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/hioraeriska/note-4778e772/reward.svg)
+[![make.fun · u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772.svg)](https://make.fun/bounty/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772)
+[![rank](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/hioraeriska/note-4778e772/rank.svg)](https://make.fun/bounty/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772)
+[![reward](https://make.fun/badge/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772/hioraeriska/note-4778e772/reward.svg)](https://make.fun/bounty/u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772?utm_source=github&utm_medium=readme&utm_campaign=u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772)
